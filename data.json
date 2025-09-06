@@ -1,0 +1,17 @@
+{
+  "factors": {
+    "travel": 0.5,
+    "diet": 0.3,
+    "energy": 0.2
+  },
+  "scenarios": [
+    {"id":1,"name":"Daily Commute","baseEmission":50,"altEmission":10,"description":"Switch to electric bike","icon":"images/icon1.jpg"},
+    {"id":2,"name":"Diet Change","baseEmission":30,"altEmission":15,"description":"Go vegetarian","icon":"images/icon2.jpg"},
+    {"id":3,"name":"Energy Use","baseEmission":40,"altEmission":20,"description":"Solar panels","icon":"images/icon3.jpg"}
+  ],
+  "offsets": [
+    {"id":1,"name":"Plant Trees","cost":5,"impact":-20,"description":"Offset via reforestation","icon":"images/tree.jpg"},
+    {"id":2,"name":"Renewable Energy","cost":10,"impact":-30,"description":"Subscribe to green energy","icon":"images/solar.jpg"},
+    {"id":3,"name":"Carbon Credits","cost":8,"impact":-25,"description":"Buy verified credits","icon":"images/credit.jpg"}
+  ]
+}

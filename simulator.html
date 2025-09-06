@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Impact Simulator - Simulator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Climate Sim</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="simulator.html" aria-current="page">Simulator</a>
+                <a href="results.html">Results</a>
+                <a href="profile.html">Profile</a>
+                <button id="dark-toggle" role="button">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <div class="material-card">
+            <h3>Interactive Scenarios</h3>
+            <div id="globe-canvas" class="three-canvas"></div>
+            <div id="scenario-builder" class="drag-container">
+                <!-- Scenarios loaded dynamically -->
+            </div>
+            <button id="run-simulation" class="btn ripple" role="button">Run Simulation</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Impact Simulator - Results</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Climate Sim</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="simulator.html">Simulator</a>
+                <a href="results.html" aria-current="page">Results</a>
+                <a href="profile.html">Profile</a>
+                <button id="dark-toggle" role="button">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <div class="material-card">
+            <h3>Your Impact Results</h3>
+            <canvas id="impact-chart"></canvas>
+            <div id="offset-recommendations" class="gamified-list">
+                <!-- Offsets loaded dynamically -->
+            </div>
+            <button id="save-results" class="btn ripple" role="button">Save to Profile</button>
+            <button class="btn ripple" role="button">Share on Social</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
